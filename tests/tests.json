@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Theme and accessibility review",
+    "status": "manual_review_pending",
+    "steps": [
+      "Check blue, lavender and peach in both themes at desktop and phone sizes.",
+      "Switch the theme, reload, and verify the saved preference.",
+      "Check keyboard focus, object controls, disclosures and reduced-motion behaviour."
+    ]
+  },
+  {
+    "name": "Additional project cards",
+    "status": "manual_review_pending",
+    "steps": [
+      "Check RecallProof, MediCare Reminder AI, Health & Hygiene — EverydayWell and DTI E-Library.",
+      "Open each Behind the build disclosure using the keyboard.",
+      "Verify source and live links open in a new tab. DTI has a source link only."
+    ]
+  }
+]
