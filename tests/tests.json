@@ -1,20 +1,124 @@
 [
   {
-    "name": "Theme and accessibility review",
-    "status": "manual_review_pending",
+    "name": "Switch and retain the blue, lavender, and peach themes",
+    "sanity": true,
+    "viewport": "desktop",
+    "covers": [
+      "light and dark mode",
+      "saved theme preference",
+      "matching contact buttons",
+      "theme toggle keyboard access",
+      "requested blue lavender and peach palette",
+      "readable controls and focus in both themes"
+    ],
+    "description": "Visitors can switch and retain both palettes while reading contact buttons, services, and keyboard focus indicators.",
     "steps": [
-      "Check blue, lavender and peach in both themes at desktop and phone sizes.",
-      "Switch the theme, reload, and verify the saved preference.",
-      "Check keyboard focus, object controls, disclosures and reduced-motion behaviour."
-    ]
+      "Use the theme toggle to select light mode.",
+      "Verify the page has a soft lavender background, the Services section is sky blue, and contact buttons and the portrait sticker have peach accents with dark readable labels.",
+      "Tab to the theme toggle and a contact link and verify their focus outlines remain visible.",
+      "Reload and verify light mode is retained.",
+      "Switch to dark mode, visit Services and Contact, then reload.",
+      "Verify the deep navy page, lavender text, blue accents, and peach contact buttons are readable and dark mode remains selected."
+    ],
+    "expected": "Both themes retain the requested palette and saved preference. Peach is a restrained accent, text and focus indicators remain readable, and services and contact actions stay usable."
   },
   {
-    "name": "Additional project cards",
-    "status": "manual_review_pending",
+    "name": "Interact with the portrait and decorative objects",
+    "viewport": "desktop",
+    "covers": [
+      "new portrait",
+      "pointer tilt",
+      "tap rotation",
+      "bounded drag and return",
+      "keyboard object interaction",
+      "transparent cutout silhouette in both themes"
+    ],
+    "description": "The supplied portrait and decorative objects have real pointer, drag, tap, and keyboard interactions.",
     "steps": [
-      "Check RecallProof, MediCare Reminder AI, Health & Hygiene — EverydayWell and DTI E-Library.",
-      "Open each Behind the build disclosure using the keyboard.",
-      "Verify source and live links open in a new tab. DTI has a source link only."
-    ]
+      "Verify the hero shows Pushpraj with glasses and green headphones as a cutout: the page background reaches the hair and shoulders, with no black rectangle, arch, frame, or card shadow. Switch between light and dark modes and verify both.",
+      "Move the pointer across the portrait, then click it to tilt.",
+      "Drag the portrait sideways and release; it should settle back within its original position.",
+      "Click the Chrome star control to rotate it.",
+      "Navigate to About and interact with the Orbiting planet, Code symbol, and Database symbol controls.",
+      "Focus an object, press Enter to rotate it, then press Escape to reset it."
+    ],
+    "expected": "The transparent cutout loads in both themes with the page visible around the subject silhouette and no black image background or card frame. Portrait and decorative interactions remain usable and bounded."
+  },
+  {
+    "name": "Explore projects and reach contact destinations",
+    "viewport": "desktop",
+    "covers": [
+      "email contact",
+      "resume PDF download",
+      "LinkedIn link",
+      "Instagram link",
+      "WhatsApp link",
+      "GitHub link",
+      "email copy feedback",
+      "RecallProof project and presenter-code limit",
+      "MediCare Reminder AI project",
+      "Health and Hygiene EverydayWell project",
+      "DTI E-Library prototype guardrail",
+      "project disclosures",
+      "project source and demo destinations"
+    ],
+    "description": "Visitors can inspect project build notes, follow correct source and demo destinations, reach contact profiles and download the resume.",
+    "steps": [
+      "Navigate to Projects and scroll past the three featured projects to More things I’ve built.",
+      "Open Behind the build on RecallProof and verify the presenter-code and AI-feedback limitations are readable; close it.",
+      "Open the build notes for MediCare Reminder AI and Health & Hygiene — EverydayWell and inspect their source and live-link destinations.",
+      "Open DTI E-Library build notes and verify the sample data and simulated sign-in and borrowing are explained.",
+      "Verify DTI has a source link to github.com/patilpushpraj39-lang/DTI-E-Library and no live-demo link.",
+      "Use Contact navigation to reach the contact section.",
+      "Check that Start a conversation targets mailto:patilpushpraj39@gmail.com.",
+      "Open the Resume PDF link and verify a PDF response.",
+      "Verify LinkedIn targets linkedin.com/in/pushpraj-patil-aa7320328/, Instagram targets instagram.com/_the_pushpraj_patil__/, and WhatsApp targets wa.me/918208238292.",
+      "Click the email-copy button; if the clipboard is denied, verify its mailto fallback."
+    ],
+    "expected": "All four cards expose useful project details and their correct destinations. Disclosures open and close with keyboard controls. DTI is clearly a frontend prototype and its unavailable demo is not offered. The PDF is available. Social and WhatsApp links target the verified destinations; email copy gives feedback when permitted or opens the mailto fallback when blocked."
+  },
+  {
+    "name": "Use the updated portfolio on a phone",
+    "viewport": "mobile",
+    "covers": [
+      "mobile theme control",
+      "mobile portrait interaction",
+      "mobile contact layout",
+      "responsive project details",
+      "mobile navigation",
+      "AI Automation service",
+      "mobile services layout",
+      "mobile blue lavender peach palette",
+      "mobile additional-project cards and disclosures"
+    ],
+    "description": "Phone visitors can switch themes, interact with the portrait, read project details, and access contact destinations without horizontal overflow.",
+    "steps": [
+      "Switch to light mode using the icon button in the top bar.",
+      "Tap the portrait and verify the page still scrolls vertically over the image.",
+      "Use Services navigation and verify AI Automation appears as service 04 with its description and tags readable without horizontal overflow.",
+      "Navigate to Projects and open then close LoanLens AI build details.",
+      "Scroll to More things I’ve built, open and close DTI E-Library build notes, and verify all four additional cards, their text and links fit within the phone viewport.",
+      "Scroll to the contact section and inspect Instagram and WhatsApp cards and the Resume PDF link."
+    ],
+    "expected": "The lavender and blue light theme with peach accents, portrait control, cards, and contact destinations are readable and usable at phone width. There is no horizontal page overflow and vertical scrolling is preserved. AI Automation appears as the fourth service, readable on a phone. The four additional project cards stack vertically without horizontal overflow, and build notes open and close."
+  },
+  {
+    "name": "Respect reduced motion and keyboard access",
+    "viewport": "desktop",
+    "covers": [
+      "reduced-motion guardrail",
+      "keyboard navigation",
+      "skip link",
+      "non-motion access to all content"
+    ],
+    "description": "Motion-sensitive visitors can read the page and operate controls without pointer tilt, dragging, or spinning animations.",
+    "steps": [
+      "Enable the browser reduced-motion preference.",
+      "Reload and activate the Skip to selected work link with the keyboard.",
+      "Return to the top and use keyboard focus to switch the theme.",
+      "Activate a decorative object and inspect its reduced-motion behavior.",
+      "Navigate through project and contact controls using Tab."
+    ],
+    "expected": "All content and controls remain accessible. Pointer tilt, drag, and spin animations are disabled for reduced-motion visitors, while theme changes and links still work."
   }
 ]

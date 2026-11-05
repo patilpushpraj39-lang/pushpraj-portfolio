@@ -17,3 +17,9 @@
 - HTTP 200 does not establish that sign-in, reminders or AI requests work end to end in the linked projects. Those workflows were not exercised.
 - Repository publication and hosting are tracked separately through GitHub commits and deployment checks. The source build checks above do not establish a successful live deployment.
 - The update retains the existing repository history and public project screenshot assets.
+
+## Publication receipts
+
+- Updated source published to `patilpushpraj39-lang/pushpraj-portfolio` on `main` at commit `c91f8714e9bc300bbe5125897f42398e5a942e41`.
+- The clean GitHub Pages build and deployment succeeded: https://github.com/patilpushpraj39-lang/pushpraj-portfolio/actions/runs/42002248439 .
+- AppDeploy published the four new project cards at https://pushpraj-web-developer-073oq6.v2.appdeploy.ai/ . Its status reported ready, with no captured frontend or network errors. That is bounded deployment evidence, not a complete manual acceptance result.
