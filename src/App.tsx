@@ -21,7 +21,6 @@ import {
   MapPin,
   Minus,
   Plus,
-  Sparkles,
 } from 'lucide-react';
 
 import { InteractiveObject } from './InteractiveObject';
@@ -32,8 +31,7 @@ import { MoreProjects } from './MoreProjects';
 const EMAIL = 'patilpushpraj39@gmail.com';
 const GITHUB = 'https://github.com/patilpushpraj39-lang';
 const LINKEDIN = 'https://www.linkedin.com/in/pushpraj-patil-aa7320328/';
-const legacyAssets =
-  'https://raw.githubusercontent.com/patilpushpraj39-lang/pushpraj-portfolio/main/public';
+const projectImages = `${import.meta.env.BASE_URL}projects`;
 
 type Project = {
   id: string;
@@ -42,6 +40,7 @@ type Project = {
   category: string;
   type: string;
   description: string;
+  note: string;
   stack: string[];
   demo: string;
   code: string;
@@ -57,15 +56,16 @@ const projects: Project[] = [
     category: 'FINTECH / WEB APPLICATION',
     type: 'Educational capstone',
     description:
-      'A clearer picture before you borrow. An educational loan planner that brings EMI calculations, repayment breakdowns, and scenario comparisons into one workspace.',
+      'My college capstone for exploring monthly loan payments, total interest, and repayment schedules.',
+    note: 'Pin a baseline in the What-if Lab, then change the loan term to see how the monthly payment and total interest move.',
     stack: ['React', 'JavaScript', 'Python', 'Tailwind CSS'],
     demo: 'https://loanlens-ai-henna.vercel.app/',
     code: `${GITHUB}/loanlens-ai`,
     accent: '#a3e7ce',
     details: [
       {
-        title: 'The idea',
-        text: 'Make loan calculations easier to explore with a visual interface and transparent assumptions.',
+        title: 'Scope',
+        text: 'The calculator uses the numbers entered by the visitor. Its results are educational estimates.',
       },
       {
         title: 'Inside the build',
@@ -84,16 +84,17 @@ const projects: Project[] = [
     category: 'HOSPITALITY / WEBSITE',
     type: 'Website project',
     description:
-      'A digital front door for a café. A warm, visual website exploring how atmosphere, menu information, and a clear layout can work together.',
+      'A café website project built around the menu and photography.',
+    note: 'The menu has its own page so visitors can go straight to the food and drinks.',
     stack: ['Web development', 'Responsive UI'],
     demo: 'https://cafe-d-cruze-v2.vercel.app/',
     code: `${GITHUB}/cafe-d-cruze-v2`,
-    image: `${legacyAssets}/projects/Screenshot_2026-08-28_133538.png`,
+    image: `${projectImages}/Screenshot_2026-08-28_133538.png`,
     accent: '#B9C8FA',
     details: [
       {
-        title: 'The idea',
-        text: 'Bring a café’s atmosphere online through a welcoming website and an easy-to-follow page structure.',
+        title: 'What to look for',
+        text: 'The photography shows the café’s atmosphere, while the menu is easy to find from the navigation.',
       },
       {
         title: 'Design focus',
@@ -112,16 +113,17 @@ const projects: Project[] = [
     category: 'WEATHER / API INTEGRATION',
     type: 'Personal project',
     description:
-      'Every forecast, a little more human. A weather application with location search, current conditions, and forecasts in an approachable interface.',
+      'A weather app that shows current conditions and forecasts for a city you search.',
+    note: 'Separate hourly and daily views let you check the chance of rain in the next few hours or scan the week.',
     stack: ['JavaScript', 'HTML / CSS', 'Open-Meteo API'],
     demo: 'https://patilpushpraj39-lang.github.io/Skyline-Weather-App/',
     code: `${GITHUB}/Skyline-Weather-App`,
-    image: `${legacyAssets}/projects/Screenshot_2026-09-01_224432.png`,
+    image: `${projectImages}/Screenshot_2026-09-01_224432.png`,
     accent: '#b5c7f1',
     details: [
       {
-        title: 'The idea',
-        text: 'Turn weather API responses into information that is easy to scan and understand.',
+        title: 'From city to forecast',
+        text: 'City search looks up coordinates before requesting forecast data.',
       },
       {
         title: 'Inside the build',
@@ -186,20 +188,30 @@ function ChromeStar({ className = '' }: { className?: string }) {
   );
 }
 
+function Monogram() {
+  return (
+    <span className="monogram" aria-hidden="true">
+      <span>P</span>
+      <span>P</span>
+    </span>
+  );
+}
+
 function HeroSection({ theme, onToggle }: { theme: 'dark' | 'light'; onToggle: () => void }) {
   const [portraitFailed, setPortraitFailed] = useState(false);
   return (
     <section className="hero" aria-labelledby="hero-title">
       <div className="nav-shell">
-      <nav className="nav" aria-label="Main navigation">
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">
-          Contact <ArrowUpRight size={15} />
+        <a className="brand-home" href="#hero-title" aria-label="Pushpraj Patil, home">
+          <Monogram />
         </a>
-      </nav>
-      <ThemeToggle theme={theme} onToggle={onToggle} />
+        <nav className="nav" aria-label="Main navigation">
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <ThemeToggle theme={theme} onToggle={onToggle} />
       </div>
       <div className="hero-overline">
         <span>
@@ -207,26 +219,25 @@ function HeroSection({ theme, onToggle }: { theme: 'dark' | 'light'; onToggle: (
           Open to internships & web projects
         </span>
         <span>
-          Pune, India <span className="small-star">✳</span> 18.5° N / 73.9° E
+          Talegaon, Pune
         </span>
       </div>
       <FadeIn delay={0.15} y={35}>
         <h1 id="hero-title" className="hero-heading hero-title">
-          Hi, I&apos;m Pushpraj
+          Pushpraj Patil
         </h1>
       </FadeIn>
       <div className="hero-middle">
-        <span className="vertical-label">IDEAS → INTERFACES → EXPERIENCES</span>
         <InteractiveObject className="hero-star" label="Chrome star"><ChromeStar /></InteractiveObject>
-        <div className="hero-orbit" aria-hidden="true" />
+        <div className="portrait-grid" aria-hidden="true" />
         <FadeIn className="portrait-position" delay={0.45}>
           <InteractiveObject className="portrait-frame" label="Pushpraj’s portrait" portrait>
             <span className="portrait-image-wrap">
               {!portraitFailed ? (
                 <img
                   className="hero-portrait"
-                  src={`${import.meta.env.BASE_URL}resources/portrait-cutout.png`}
-                  alt="Stylized 3D portrait of Pushpraj with glasses and headphones"
+                  src={`${import.meta.env.BASE_URL}images/pushpraj-about.jpg`}
+                  alt="Pushpraj Patil wearing glasses and headphones"
                   draggable={false}
                   loading="eager"
                   onError={() => setPortraitFailed(true)}
@@ -234,36 +245,22 @@ function HeroSection({ theme, onToggle }: { theme: 'dark' | 'light'; onToggle: (
               ) : (
                 <div className="portrait-fallback">
                   <Code2 size={72} strokeWidth={1} />
-                  <span>
-                    PP<span className="text-[#b5ef81]">.</span>
-                  </span>
-                  <small>DEVELOPER / CREATIVE THINKER</small>
+                  <span>PP</span>
                 </div>
               )}
             </span>
           </InteractiveObject>
-          <span className="portrait-sticker">
-            <Sparkles size={14} /> Built with curiosity.
-          </span>
         </FadeIn>
-        <span className="hero-right-label">
-          WEB DEVELOPER
-          <br />& ENGINEERING STUDENT
-        </span>
       </div>
       <div className="hero-bottom">
         <FadeIn delay={0.3}>
           <p>
-            Thoughtful websites.
-            <br />
-            Useful interactions.
-            <br />
-            <span>A little unexpected.</span>
+            Web developer and Computer Engineering student.
           </p>
         </FadeIn>
-        <a className="scroll-cue" href="#selected-glimpses">
+        <a className="scroll-cue" href="#projects">
           <ArrowDown size={19} />
-          <span>SCROLL TO EXPLORE</span>
+          <span>SELECTED WORK</span>
         </a>
         <FadeIn delay={0.5}>
           <div className="hero-actions"><ContactButton /><ResumeButton /></div>
@@ -363,13 +360,7 @@ function ProjectVisual({
     <div className={`visual-fallback visual-${project.id}`}>
       <span>{project.category}</span>
       <h4>{project.name}</h4>
-      <p>
-        {project.id === 'cafe'
-          ? 'Good coffee. A welcoming digital space.'
-          : 'A clearer view of the day ahead.'}
-      </p>
-      <ArrowUpRight size={36} />
-      <small>PROJECT OVERVIEW</small>
+      <p>{project.description}</p>
     </div>
   );
 }
@@ -391,8 +382,7 @@ function MarqueeSection() {
       aria-label="Project glimpses"
     >
       <div className="section-kicker">
-        <span>SMALL GLIMPSES. REAL BUILDS.</span>
-        <span>SELECTED EXPLORATIONS / 01—03</span>
+        <span>PROJECT PREVIEWS</span>
       </div>
       {[0, 1].map(row => (
         <motion.div
@@ -407,61 +397,12 @@ function MarqueeSection() {
                 project={projects[(i + row) % projects.length]}
                 compact
               />
-              <div className="marquee-caption">
-                <span>{projects[(i + row) % projects.length].name}</span>
-                <ArrowUpRight size={15} />
-              </div>
+              <div className="marquee-caption">{projects[(i + row) % projects.length].name}</div>
             </div>
           ))}
         </motion.div>
       ))}
     </section>
-  );
-}
-
-function Character({
-  children,
-  progress,
-  range,
-}: {
-  children: string;
-  progress: MotionValue<number>;
-  range: [number, number];
-}) {
-  const opacity = useTransform(progress, range, [0.2, 1]);
-  return <motion.span style={{ opacity }}>{children}</motion.span>;
-}
-function AnimatedText({ text }: { text: string }) {
-  const ref = useRef<HTMLParagraphElement>(null);
-  const reduced = useReducedMotion();
-  const { scrollYProgress } = useScroll({
-    target: ref,
-    offset: ['start 0.8', 'end 0.35'],
-  });
-  let index = 0;
-  return (
-    <p ref={ref} className="about-copy" aria-label={text}>
-      <span aria-hidden="true">
-        {text.split(' ').map((word, wi) => (
-          <span className="word" key={wi}>
-            {[...(word + ' ')].map(c => {
-              const i = index++;
-              return reduced ? (
-                <span key={i}>{c}</span>
-              ) : (
-                <Character
-                  key={i}
-                  progress={scrollYProgress}
-                  range={[i / text.length, Math.min(1, i / text.length + 0.08)]}
-                >
-                  {c}
-                </Character>
-              );
-            })}
-          </span>
-        ))}
-      </span>
-    </p>
   );
 }
 
@@ -477,12 +418,15 @@ function AboutSection() {
       <InteractiveObject className="about-code" label="Code symbol"><span className="code-visual" aria-hidden="true">&lt;/&gt;</span></InteractiveObject>
       <InteractiveObject className="about-cube" label="Database symbol"><Database size={74} strokeWidth={1} aria-hidden="true" /></InteractiveObject>
       <FadeIn>
-        <span className="eyebrow">A PERSON BEHIND THE PIXELS</span>
         <h2 id="about-title" className="hero-heading display-heading">
           About me
         </h2>
       </FadeIn>
-      <AnimatedText text="I’m Pushpraj Patil, a Computer Engineering student in Pune. I build responsive websites and interactive web experiences with React and JavaScript. I care about the small details: clear layouts, useful interactions, and interfaces that feel good to use. Always learning. Always building." />
+      <p className="about-copy">
+        I study Computer Engineering in Talegaon. My recent projects include a café site,
+        a weather app with city search, and a college capstone for comparing loan repayments.
+        I’m looking for a web development internship and taking on small website projects.
+      </p>
       <FadeIn>
         <div className="about-facts">
           <span>
@@ -508,25 +452,25 @@ const services = [
   {
     title: 'Responsive websites',
     description:
-      'Business and personal websites with thoughtful layouts, clear navigation, and a consistent experience across phone, tablet, and desktop.',
+      'I build sites for businesses and individuals, including pages for your services, menu, or contact details.',
     tags: 'LANDING PAGES / BUSINESS WEBSITES',
   },
   {
     title: 'React interfaces',
     description:
-      'Interactive interfaces built from reusable components, with attention to forms, state, loading feedback, and the details that make a page feel complete.',
+      'I build forms, filters, and dashboards in React, including loading and error states.',
     tags: 'COMPONENTS / INTERACTIVE UI',
   },
   {
     title: 'API integration',
     description:
-      'Connect useful data to a clear interface. Search, location, weather, and other API-powered features presented in a way people can understand.',
+      'I connect websites to external data, such as city search and live forecasts in Skyline Weather.',
     tags: 'REST APIs / DATA-DRIVEN EXPERIENCES',
   },
   {
     title: 'AI Automation',
     description:
-      'AI-assisted workflows, chatbots, and integrations that connect everyday tools and reduce repetitive tasks, with human review where it matters.',
+      'I can prototype AI-assisted tasks such as turning notes into questions or sorting incoming requests for review.',
     tags: 'CHATBOTS / WORKFLOW AUTOMATION / TOOL INTEGRATION',
   },
 ];
@@ -537,14 +481,6 @@ function ServicesSection() {
       className="services"
       aria-labelledby="services-title"
     >
-      <div className="services-top">
-        <span className="eyebrow">WHAT I CAN HELP YOU BUILD</span>
-        <span className="service-note">
-          From the first idea
-          <br />
-          to the final detail.
-        </span>
-      </div>
       <FadeIn>
         <h2 id="services-title" className="display-heading">
           Services<span className="heading-dot">.</span>
@@ -571,9 +507,7 @@ function ServicesSection() {
       </div>
       <div className="services-bottom">
         <p>
-          Have something in mind?
-          <br />
-          <span>Let&apos;s work out a sensible scope.</span>
+          Tell me what you need and when you’d like it ready.
         </p>
         <a
           href={`mailto:${EMAIL}?subject=Website%20project%20enquiry`}
@@ -630,8 +564,11 @@ function ProjectCard({
         </div>
         <div className="project-media">
           <div className="project-summary">
-            <span className="project-small-label">THE BUILD</span>
             <p>{project.description}</p>
+            <div className="build-note">
+              <h4>Build note</h4>
+              <p>{project.note}</p>
+            </div>
             <div className="project-stack">
               {project.stack.map(t => (
                 <span key={t}>{t}</span>
@@ -709,22 +646,14 @@ function ProjectsSection() {
     >
       <div className="projects-intro">
         <FadeIn>
-          <span className="eyebrow">LESS TALK. MORE BUILDING.</span>
           <h2 id="projects-title" className="hero-heading display-heading">
             Selected
             <br />
             <span className="work-line">
-              work<span className="work-asterisk">✳</span>
+              work
             </span>
           </h2>
         </FadeIn>
-        <p>
-          A few things I&apos;ve built,
-          <br />
-          explored, and learned from.
-          <br />
-          <span>Each with a different problem to solve.</span>
-        </p>
       </div>
       <div ref={ref} className="projects-stack">
         {projects.map((p, i) => (
@@ -738,7 +667,7 @@ function ProjectsSection() {
       </div>
       <MoreProjects />
       <a href={GITHUB} target="_blank" rel="noreferrer" className="more-work">
-        MORE EXPLORATIONS ON GITHUB <ArrowUpRight size={20} />
+        MORE PROJECTS ON GITHUB <ArrowUpRight size={20} />
       </a>
     </section>
   );
@@ -763,21 +692,13 @@ function ContactSection() {
       <div className="contact-top">
         <span className="eyebrow">
           <i className="status-dot" />
-          OPEN TO THE NEXT CHAPTER
+          AVAILABLE FOR WEB PROJECTS
         </span>
-        <span>INTERNSHIPS / FREELANCE / COLLABORATION</span>
+        <span>FREELANCE & INTERNSHIPS</span>
       </div>
       <FadeIn>
         <h2>
-          Have a good
-          <br />
-          idea<span className="hero-heading">?</span>{' '}
-          <span className="contact-heading-muted">
-            Let&apos;s
-            <br />
-            build it.
-          </span>
-          <ArrowUpRight className="contact-huge-arrow" strokeWidth={1} />
+          Get in touch<span className="hero-heading">.</span>
         </h2>
       </FadeIn>
       <div className="contact-actions">
@@ -790,8 +711,8 @@ function ContactSection() {
       </div>
       <ContactLinks />
       <div className="footer-bottom">
-        <a href="#hero-title" className="wordmark">
-          PUSHPRAJ<span>✳</span>
+        <a href="#hero-title" className="brand-home" aria-label="Pushpraj Patil, back to top">
+          <Monogram />
         </a>
         <span>© {new Date().getFullYear()} Pushpraj Patil</span>
         <div className="footer-socials">

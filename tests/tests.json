@@ -31,18 +31,18 @@
       "tap rotation",
       "bounded drag and return",
       "keyboard object interaction",
-      "transparent cutout silhouette in both themes"
+      "original photograph in both themes"
     ],
     "description": "The supplied portrait and decorative objects have real pointer, drag, tap, and keyboard interactions.",
     "steps": [
-      "Verify the hero shows Pushpraj with glasses and green headphones as a cutout: the page background reaches the hair and shoulders, with no black rectangle, arch, frame, or card shadow. Switch between light and dark modes and verify both.",
+      "Verify the hero shows the original photograph of Pushpraj with glasses and green headphones. Switch between light and dark modes and verify both.",
       "Move the pointer across the portrait, then click it to tilt.",
       "Drag the portrait sideways and release; it should settle back within its original position.",
       "Click the Chrome star control to rotate it.",
       "Navigate to About and interact with the Orbiting planet, Code symbol, and Database symbol controls.",
       "Focus an object, press Enter to rotate it, then press Escape to reset it."
     ],
-    "expected": "The transparent cutout loads in both themes with the page visible around the subject silhouette and no black image background or card frame. Portrait and decorative interactions remain usable and bounded."
+    "expected": "The original photograph loads inside its frame in both themes. Portrait and decorative interactions remain usable and bounded."
   },
   {
     "name": "Explore projects and reach contact destinations",
@@ -96,7 +96,7 @@
       "Switch to light mode using the icon button in the top bar.",
       "Tap the portrait and verify the page still scrolls vertically over the image.",
       "Use Services navigation and verify AI Automation appears as service 04 with its description and tags readable without horizontal overflow.",
-      "Navigate to Projects and open then close LoanLens AI build details.",
+      "Navigate to Projects, read the LoanLens AI build note, then open and close its build details.",
       "Scroll to More things I’ve built, open and close DTI E-Library build notes, and verify all four additional cards, their text and links fit within the phone viewport.",
       "Scroll to the contact section and inspect Instagram and WhatsApp cards and the Resume PDF link."
     ],

@@ -19,9 +19,9 @@ The static production build is written to `dist/`.
 ## Features
 
 - Midnight navy and mist grey themes with blue links and periwinkle contact buttons.
-- Transparent retouched portrait, interactive decorative objects and reduced-motion support.
+- Portrait photograph, a PP monogram, interactive objects and reduced-motion support.
 - Responsive websites, React interfaces, API integration and AI Automation services.
-- Featured builds: LoanLens AI, Cafe D’ Cruze and Skyline Weather.
+- Featured builds with implementation notes: LoanLens AI, Cafe D’ Cruze and Skyline Weather.
 - Additional project cards: RecallProof, MediCare Reminder AI, Health & Hygiene — EverydayWell and DTI E-Library.
 - Social destinations, email and a downloadable résumé.
 
@@ -38,7 +38,7 @@ Descriptions for the four additional cards were checked against their public rep
 | `src/ContactLinks.tsx` | Social links and résumé |
 | `src/ThemeToggle.tsx` | Saved theme preference |
 | `src/InteractiveObject.tsx` | Object and portrait interaction |
-| `public/resources/` | Portrait and résumé |
+| `public/images/` and `public/resources/` | Portrait and résumé |
 
 This copy restores the published November 5 styling and portrait changes on top of the saved editable source, then adds four project cards. It excludes AppDeploy's injected hosting overlay and service worker.
 
