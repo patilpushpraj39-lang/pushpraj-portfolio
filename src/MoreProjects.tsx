@@ -58,7 +58,11 @@ export function MoreProjects() {
   return (
     <section className="more-projects" aria-labelledby="more-projects-title">
       <div className="more-projects-heading">
-        <h3 id="more-projects-title">More things I’ve built<span>.</span></h3>
+        <div>
+          <span className="eyebrow">MORE IDEAS, MADE TANGIBLE</span>
+          <h3 id="more-projects-title">More things I’ve built<span>.</span></h3>
+        </div>
+        <p>Different problems. More ways to learn.</p>
       </div>
       <div className="more-projects-grid">
         {moreProjects.map(({ icon: Icon, ...project }) => (
