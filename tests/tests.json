@@ -1,6 +1,6 @@
 [
   {
-    "name": "Switch and retain the midnight navy and mist grey themes",
+    "name": "Switch and retain the charcoal and concrete grey themes",
     "sanity": true,
     "viewport": "desktop",
     "covers": [
@@ -8,19 +8,19 @@
       "saved theme preference",
       "matching contact buttons",
       "theme toggle keyboard access",
-      "navy, grey, blue and periwinkle palette",
+      "charcoal, stone and olive palette",
       "readable controls and focus in both themes"
     ],
     "description": "Visitors can switch and retain both palettes while reading contact buttons, services, and keyboard focus indicators.",
     "steps": [
       "Use the theme toggle to select light mode.",
-      "Verify the mist grey page, lighter blue-grey project cards and Services section, deep blue links, and periwinkle contact buttons with dark text.",
+      "Verify the concrete grey page, soft stone project cards and Services section, deep olive links, and soft olive contact buttons with dark text.",
       "Tab to the theme toggle and a contact link and verify their focus outlines remain visible.",
       "Reload and verify light mode is retained.",
       "Switch to dark mode, visit Services and Contact, then reload.",
-      "Verify the midnight navy page, slate navy project cards, pale lavender text, sky blue links, and periwinkle contact buttons. Confirm dark mode remains selected."
+      "Verify the charcoal page, slate project cards, chalk text, soft olive links, and olive contact buttons. Confirm dark mode remains selected."
     ],
-    "expected": "Both themes retain the requested palette and saved preference. Periwinkle is a restrained accent, text and focus indicators remain readable, and services and contact actions stay usable."
+    "expected": "Both themes retain the requested palette and saved preference. Olive is a restrained accent, text and focus indicators remain readable, and services and contact actions stay usable."
   },
   {
     "name": "Interact with the portrait and decorative objects",
@@ -88,7 +88,7 @@
       "mobile navigation",
       "AI Automation service",
       "mobile services layout",
-      "mobile navy, grey, blue and periwinkle palette",
+      "mobile charcoal, stone and olive palette",
       "mobile additional-project cards and disclosures"
     ],
     "description": "Phone visitors can switch themes, interact with the portrait, read project details, and access contact destinations without horizontal overflow.",
@@ -100,7 +100,7 @@
       "Scroll to More things I’ve built, open and close DTI E-Library build notes, and verify all four additional cards, their text and links fit within the phone viewport.",
       "Scroll to the contact section and inspect Instagram and WhatsApp cards and the Resume PDF link."
     ],
-    "expected": "The mist grey light theme with deep blue links and periwinkle buttons, portrait control, cards, and contact destinations are readable and usable at phone width. There is no horizontal page overflow and vertical scrolling is preserved. AI Automation appears as the fourth service, readable on a phone. The four additional project cards stack vertically without horizontal overflow, and build notes open and close."
+    "expected": "The concrete grey light theme with deep olive links and soft olive buttons, portrait control, cards, and contact destinations are readable and usable at phone width. There is no horizontal page overflow and vertical scrolling is preserved. AI Automation appears as the fourth service, readable on a phone. The four additional project cards stack vertically without horizontal overflow, and build notes open and close."
   },
   {
     "name": "Respect reduced motion and keyboard access",

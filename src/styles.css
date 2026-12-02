@@ -103,33 +103,14 @@ a:focus-visible {
   gap: 24px;
   padding: 17px 30px;
   border-radius: 100px;
-  background: linear-gradient(
-    123deg,
-    #18011f 7%,
-    #b600a8 37%,
-    #7621b0 72%,
-    #B9C8FA 100%
-  );
-  box-shadow:
-    0 4px 4px #b501a740,
-    inset 4px 4px 12px #7721b1;
-  outline: 2px solid #ffffffd9;
-  outline-offset: -4px;
-  color: white;
   font-size: 13px;
   font-weight: 500;
   text-transform: uppercase;
   letter-spacing: 1.8px;
-  transition:
-    transform 0.25s,
-    box-shadow 0.25s;
   white-space: nowrap;
 }
 .contact-button:hover {
   transform: translateY(-3px);
-  box-shadow:
-    0 8px 32px #b600a833,
-    inset 4px 4px 12px #7721b1;
 }
 .contact-button svg {
   flex-shrink: 0;
@@ -905,8 +886,8 @@ a:focus-visible {
 }
 .visual-cafe {
   background:
-    radial-gradient(ellipse at 80% 15%, #546C8D99, transparent 60%), #1B2536;
-  color: #E9E8F8;
+    radial-gradient(ellipse at 80% 15%, #69795899, transparent 60%), #252D33;
+  color: var(--silver);
 }
 .visual-skyline {
   background:
@@ -1876,58 +1857,47 @@ a:focus-visible {
 }
 
 
-/* Shared blue, lavender and periwinkle palette. */
+/* Charcoal, stone and olive palette. */
 :root,:root[data-theme=dark] {
-  --blue: #8DB9F0;
-  --lavender: #E9E8F8;
-  --accent-fill: #B9C8FA;
-  --page: #111722;
-  --surface: #1B2536;
-  --ink: #E9E8F8;
-  --muted: #B6C2D9;
-  --faint: #A6B5CF;
-  --heading-muted: #8DB9F0;
-  --line: rgba(141, 185, 240, .22);
-  --strong-line: rgba(141, 185, 240, .58);
-  --heading-top: #E9E8F8;
-  --heading-bottom: #8DB9F0;
-  --button-ink: #263248;
-  --button-shadow: rgba(141, 185, 240, .14);
-  --card-shadow: rgba(5, 10, 19, .25);
-  --service-bg: #1B2B43;
-  --service-ink: #E9E8F8;
-  --service-muted: #BECAE1;
-  --service-accent: #8DB9F0;
-  --service-line: rgba(141, 185, 240, .28);
-  --toy-surface: #263650;
-  --accent-ink: #8DB9F0;
-  --highlight-ink: var(--accent-fill);
+  --accent-fill: #BAC593;
+  --accent-hover: #CCD6A9;
+  --silver: #EDF0E8;
+  --page: #161B20;
+  --surface: #252D33;
+  --ink: #EDF0E8;
+  --muted: #BEC7C2;
+  --line: rgba(186, 197, 147, .22);
+  --strong-line: rgba(186, 197, 147, .55);
+  --heading-top: var(--silver);
+  --heading-bottom: #A8B2B4;
+  --button-ink: #232B27;
+  --button-shadow: rgba(186, 197, 147, .14);
+  --card-shadow: rgba(12, 16, 18, .3);
+  --service-muted: #C5CECA;
+  --service-line: rgba(186, 197, 147, .28);
+  --toy-surface: #303A3E;
+  --accent-ink: var(--accent-fill);
+  --highlight-ink: var(--accent-hover);
   --focus: var(--accent-fill);
   color-scheme:dark
 }
 :root[data-theme=light] {
-  --page: #E4E8F0;
-  --surface: #F0F2F8;
-  --ink: #263248;
-  --muted: #536079;
-  --faint: #59647A;
-  --heading-muted: #69778E;
-  --line: rgba(38, 50, 72, .2);
-  --strong-line: rgba(53, 92, 144, .58);
-  --heading-top: #4C6F9E;
-  --heading-bottom: #263248;
-  --button-ink: #263248;
-  --button-shadow: rgba(53, 92, 144, .13);
-  --card-shadow: rgba(38, 50, 72, .12);
-  --service-bg: var(--surface);
-  --service-ink: #263248;
-  --service-muted: #34445C;
-  --service-accent: var(--accent-ink);
-  --service-line: rgba(38, 50, 72, .28);
-  --toy-surface: #C7DAF4;
-  --accent-ink: #355C90;
-  --highlight-ink: #303A72;
-  --focus: #355C90;
+  --page: #E5E7E2;
+  --surface: #F1F2EE;
+  --ink: #232B27;
+  --muted: #526057;
+  --line: rgba(35, 43, 39, .2);
+  --strong-line: rgba(75, 93, 56, .56);
+  --heading-top: #62706F;
+  --heading-bottom: #232B27;
+  --button-shadow: rgba(75, 93, 56, .15);
+  --card-shadow: rgba(35, 43, 39, .12);
+  --service-muted: #45534B;
+  --service-line: rgba(35, 43, 39, .27);
+  --toy-surface: #D1D8CB;
+  --accent-ink: #4B5D38;
+  --highlight-ink: #35452A;
+  --focus: var(--accent-ink);
   color-scheme:light
 }
 html,body,#root,main {
@@ -1936,18 +1906,18 @@ html,body,#root,main {
 }
 ::-moz-selection {
   background:var(--accent-fill);
-  color:#263248
+  color:var(--button-ink)
 }
 ::selection {
   background:var(--accent-fill);
-  color:#263248
+  color:var(--button-ink)
 }
 a:focus-visible,button:focus-visible {
   outline-color:var(--focus)
 }
 .skip-link {
   background:var(--accent-fill);
-  color:#263248
+  color:var(--button-ink)
 }
 .hero-heading {
   background-image:linear-gradient(180deg,var(--heading-top),var(--heading-bottom))
@@ -1975,33 +1945,37 @@ a:focus-visible,button:focus-visible {
 .contact-button {
   background:var(--accent-fill);
   color:var(--button-ink);
-  outline:1px solid rgba(38,50,72,.35);
+  outline:1px solid rgba(35,43,39,.35);
   outline-offset:-4px;
   box-shadow:inset 0 1px #ffffff4d,0 7px 22px var(--button-shadow);
   transition:background .25s,transform .25s,box-shadow .25s
 }
 .contact-button:hover {
-  background:var(--blue);
+  background:var(--accent-hover);
   box-shadow:inset 0 1px #ffffff59,0 10px 30px var(--button-shadow)
+}
+.contact-button:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 4px;
 }
 .contact-button:active {
   transform:translateY(0)
 }
 .services {
-  background:var(--service-bg);
-  color:var(--service-ink)
+  background:var(--surface);
+  color:var(--ink)
 }
 .service p,.service-tags {
   color:var(--service-muted)
 }
 .heading-dot {
-  color:var(--service-accent)
+  color:var(--accent-ink)
 }
 .service,.services-bottom {
   border-color:var(--service-line)
 }
 .service-number,.service-arrow {
-  color:var(--service-accent);
+  color:var(--accent-ink);
   transition:color .2s
 }
 .service:hover .service-number,.service:hover .service-arrow {
@@ -2010,10 +1984,10 @@ a:focus-visible,button:focus-visible {
 .light-contact {
   background:var(--accent-fill);
   color:var(--button-ink);
-  border-color:#26324866
+  border-color:#232b2766
 }
 .light-contact:hover {
-  background:var(--lavender);
+  background:var(--accent-hover);
   color:var(--button-ink)
 }
 .project-card {
@@ -2052,11 +2026,11 @@ a:focus-visible,button:focus-visible {
   border-color:var(--line)
 }
 .marquee-caption {
-  background:linear-gradient(transparent,#111722eb);
-  color:var(--lavender)
+  background:linear-gradient(transparent,#161b20eb);
+  color:var(--silver)
 }
 .chrome-star span {
-  background:linear-gradient(140deg,var(--lavender) 3%,#6D8FB9 28%,#263248 46%,var(--blue) 52%,var(--accent-fill) 63%,#546C8D 75%,#111722 95%)
+  background:linear-gradient(140deg,var(--silver) 3%,#7C8988 28%,#2F3B3A 46%,#A8B2B4 52%,var(--accent-fill) 63%,#68776D 75%,#161B20 95%)
 }
 .colophon,.colophon-button {
   background:var(--surface);
@@ -2222,7 +2196,7 @@ a:focus-visible,button:focus-visible {
   height:100%;
   border-radius:50%;
   position:relative;
-  background:radial-gradient(circle at 30% 27%,var(--lavender) 0%,var(--blue) 11%,#4C6F9E 31%,#1B2B43 51%,#789AC7 72%,#111722 88%);
+  background:radial-gradient(circle at 30% 27%,var(--silver) 0%,var(--accent-fill) 11%,#697958 31%,#303A3E 51%,#939F7C 72%,#161B20 88%);
   box-shadow:inset -10px -5px 20px #0007,10px 14px 20px #0003
 }
 .planet-visual:after {
@@ -2232,9 +2206,9 @@ a:focus-visible,button:focus-visible {
   right:-26px;
   bottom:12px;
   left:-26px;
-  border:9px solid var(--blue);
-  border-top-color:#355c90;
-  border-bottom-color:var(--lavender);
+  border:9px solid var(--accent-fill);
+  border-top-color:#4B5D38;
+  border-bottom-color:var(--silver);
   border-radius:50%;
   transform:rotate(-30deg) scaleY(.36);
   box-shadow:0 6px 5px #0004
@@ -2246,7 +2220,7 @@ a:focus-visible,button:focus-visible {
 }
 .code-visual {
   display:block;
-  background:linear-gradient(140deg,var(--lavender),#4C6F9E 35%,var(--blue) 48%,#263248 66%,var(--accent-fill));
+  background:linear-gradient(140deg,var(--silver),#677673 35%,#A8B2B4 48%,#303A3E 66%,var(--accent-fill));
   -webkit-background-clip:text;
   background-clip:text;
   -webkit-text-fill-color:transparent;

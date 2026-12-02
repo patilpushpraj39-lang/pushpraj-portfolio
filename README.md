@@ -18,7 +18,7 @@ The static production build is written to `dist/`.
 
 ## Features
 
-- Midnight navy and mist grey themes with blue links and periwinkle contact buttons.
+- Charcoal and concrete grey themes with olive links and contact buttons.
 - Portrait photograph, a PP monogram, interactive objects and reduced-motion support.
 - Responsive websites, React interfaces, API integration and AI Automation services.
 - Featured builds with implementation notes: LoanLens AI, Cafe D’ Cruze and Skyline Weather.
