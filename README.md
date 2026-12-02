@@ -18,7 +18,7 @@ The static production build is written to `dist/`.
 
 ## Features
 
-- Light and dark themes using blue `#8DB9F0`, lavender `#E9E8F8` and periwinkle `#B9C8FA`.
+- Midnight navy and mist grey themes with blue links and periwinkle contact buttons.
 - Transparent retouched portrait, interactive decorative objects and reduced-motion support.
 - Responsive websites, React interfaces, API integration and AI Automation services.
 - Featured builds: LoanLens AI, Cafe D’ Cruze and Skyline Weather.

@@ -2131,8 +2131,8 @@ a:focus-visible {
   color-scheme:dark
 }
 :root[data-theme=light] {
-  --page: #E9E8F8;
-  --surface: #DCE5F7;
+  --page: #E4E8F0;
+  --surface: #F0F2F8;
   --ink: #263248;
   --muted: #536079;
   --faint: #59647A;
@@ -2144,10 +2144,10 @@ a:focus-visible {
   --button-ink: #263248;
   --button-shadow: rgba(53, 92, 144, .13);
   --card-shadow: rgba(38, 50, 72, .12);
-  --service-bg: #8DB9F0;
+  --service-bg: var(--surface);
   --service-ink: #263248;
   --service-muted: #34445C;
-  --service-accent: #263248;
+  --service-accent: var(--accent-ink);
   --service-line: rgba(38, 50, 72, .28);
   --toy-surface: #C7DAF4;
   --accent-ink: #355C90;
@@ -2189,8 +2189,8 @@ a:focus-visible,button:focus-visible {
 .small-star,.skills-strip span,.wordmark span {
   color:var(--highlight-ink)
 }
-.status-dot,:root[data-theme=light] .status-dot {
-  background:var(--accent-fill);
+.status-dot {
+  background:var(--accent-ink);
   box-shadow:none
 }
 .hero-orbit {
@@ -2199,6 +2199,9 @@ a:focus-visible,button:focus-visible {
 .hero-orbit:before {
   background:var(--accent-ink);
   box-shadow:none
+}
+.nav a,.footer-socials a {
+  color:var(--accent-ink)
 }
 .nav a:hover {
   color:var(--highlight-ink);
@@ -2227,7 +2230,7 @@ a:focus-visible,button:focus-visible {
   color:var(--service-muted)
 }
 .heading-dot {
-  color:var(--lavender)
+  color:var(--service-accent)
 }
 .service,.services-bottom {
   border-color:var(--service-line)
@@ -2241,15 +2244,15 @@ a:focus-visible,button:focus-visible {
 }
 .light-contact {
   background:var(--accent-fill);
-  color:#263248;
+  color:var(--button-ink);
   border-color:#26324866
 }
 .light-contact:hover {
   background:var(--lavender);
-  color:#263248
+  color:var(--button-ink)
 }
 .project-card {
-  background:var(--page);
+  background:var(--surface);
   border-color:var(--strong-line);
   box-shadow:0 -16px 50px var(--card-shadow)
 }
@@ -2266,16 +2269,16 @@ a:focus-visible,button:focus-visible {
   color:var(--muted)
 }
 .project-stack span {
-  background:var(--surface);
+  background:var(--page);
   border-color:var(--line);
   color:var(--muted)
 }
 .outline-button {
-  color:var(--ink);
+  color:var(--accent-ink);
   border-color:var(--strong-line)
 }
 .outline-button:hover {
-  background:var(--surface)
+  background:var(--page)
 }
 .source-link:hover,.more-work:hover,.footer-socials a:hover,.detail-toggle:hover {
   color:var(--highlight-ink)
