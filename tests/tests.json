@@ -1,6 +1,6 @@
 [
   {
-    "name": "Switch and retain the blue, lavender, and peach themes",
+    "name": "Switch and retain the blue, lavender, and periwinkle themes",
     "sanity": true,
     "viewport": "desktop",
     "covers": [
@@ -8,19 +8,19 @@
       "saved theme preference",
       "matching contact buttons",
       "theme toggle keyboard access",
-      "requested blue lavender and peach palette",
+      "requested blue lavender and periwinkle palette",
       "readable controls and focus in both themes"
     ],
     "description": "Visitors can switch and retain both palettes while reading contact buttons, services, and keyboard focus indicators.",
     "steps": [
       "Use the theme toggle to select light mode.",
-      "Verify the page has a soft lavender background, the Services section is sky blue, and contact buttons and the portrait sticker have peach accents with dark readable labels.",
+      "Verify the page has a soft lavender background, the Services section is sky blue, and contact buttons and the portrait sticker have periwinkle accents with dark readable labels.",
       "Tab to the theme toggle and a contact link and verify their focus outlines remain visible.",
       "Reload and verify light mode is retained.",
       "Switch to dark mode, visit Services and Contact, then reload.",
-      "Verify the deep navy page, lavender text, blue accents, and peach contact buttons are readable and dark mode remains selected."
+      "Verify the deep navy page, lavender text, blue accents, and periwinkle contact buttons are readable and dark mode remains selected."
     ],
-    "expected": "Both themes retain the requested palette and saved preference. Peach is a restrained accent, text and focus indicators remain readable, and services and contact actions stay usable."
+    "expected": "Both themes retain the requested palette and saved preference. Periwinkle is a restrained accent, text and focus indicators remain readable, and services and contact actions stay usable."
   },
   {
     "name": "Interact with the portrait and decorative objects",
@@ -88,7 +88,7 @@
       "mobile navigation",
       "AI Automation service",
       "mobile services layout",
-      "mobile blue lavender peach palette",
+      "mobile blue lavender periwinkle palette",
       "mobile additional-project cards and disclosures"
     ],
     "description": "Phone visitors can switch themes, interact with the portrait, read project details, and access contact destinations without horizontal overflow.",
@@ -100,7 +100,7 @@
       "Scroll to More things I’ve built, open and close DTI E-Library build notes, and verify all four additional cards, their text and links fit within the phone viewport.",
       "Scroll to the contact section and inspect Instagram and WhatsApp cards and the Resume PDF link."
     ],
-    "expected": "The lavender and blue light theme with peach accents, portrait control, cards, and contact destinations are readable and usable at phone width. There is no horizontal page overflow and vertical scrolling is preserved. AI Automation appears as the fourth service, readable on a phone. The four additional project cards stack vertically without horizontal overflow, and build notes open and close."
+    "expected": "The lavender and blue light theme with periwinkle accents, portrait control, cards, and contact destinations are readable and usable at phone width. There is no horizontal page overflow and vertical scrolling is preserved. AI Automation appears as the fourth service, readable on a phone. The four additional project cards stack vertically without horizontal overflow, and build notes open and close."
   },
   {
     "name": "Respect reduced motion and keyboard access",

@@ -109,7 +109,7 @@ a:focus-visible {
     #18011f 7%,
     #b600a8 37%,
     #7621b0 72%,
-    #be4c00 100%
+    #B9C8FA 100%
   );
   box-shadow:
     0 4px 4px #b501a740,
@@ -1022,8 +1022,8 @@ a:focus-visible {
 }
 .visual-cafe {
   background:
-    radial-gradient(ellipse at 80% 15%, #89624499, transparent 60%), #30251c;
-  color: #eee0cf;
+    radial-gradient(ellipse at 80% 15%, #546C8D99, transparent 60%), #1B2536;
+  color: #E9E8F8;
 }
 .visual-skyline {
   background:
@@ -2101,11 +2101,11 @@ a:focus-visible {
 }
 
 
-/* Shared blue, lavender and peach palette, restored from the published portfolio. */
+/* Shared blue, lavender and periwinkle palette. */
 :root,:root[data-theme=dark] {
   --blue: #8DB9F0;
   --lavender: #E9E8F8;
-  --peach: #F5B69E;
+  --accent-fill: #B9C8FA;
   --page: #111722;
   --surface: #1B2536;
   --ink: #E9E8F8;
@@ -2117,7 +2117,7 @@ a:focus-visible {
   --heading-top: #E9E8F8;
   --heading-bottom: #8DB9F0;
   --button-ink: #263248;
-  --button-shadow: rgba(245, 182, 158, .14);
+  --button-shadow: rgba(141, 185, 240, .14);
   --card-shadow: rgba(5, 10, 19, .25);
   --service-bg: #1B2B43;
   --service-ink: #E9E8F8;
@@ -2126,8 +2126,8 @@ a:focus-visible {
   --service-line: rgba(141, 185, 240, .28);
   --toy-surface: #263650;
   --accent-ink: #8DB9F0;
-  --warm-ink: #F5B69E;
-  --focus: #F5B69E;
+  --highlight-ink: var(--accent-fill);
+  --focus: var(--accent-fill);
   color-scheme:dark
 }
 :root[data-theme=light] {
@@ -2142,7 +2142,7 @@ a:focus-visible {
   --heading-top: #4C6F9E;
   --heading-bottom: #263248;
   --button-ink: #263248;
-  --button-shadow: rgba(138, 73, 55, .13);
+  --button-shadow: rgba(53, 92, 144, .13);
   --card-shadow: rgba(38, 50, 72, .12);
   --service-bg: #8DB9F0;
   --service-ink: #263248;
@@ -2151,7 +2151,7 @@ a:focus-visible {
   --service-line: rgba(38, 50, 72, .28);
   --toy-surface: #C7DAF4;
   --accent-ink: #355C90;
-  --warm-ink: #8A4937;
+  --highlight-ink: #303A72;
   --focus: #355C90;
   color-scheme:light
 }
@@ -2160,18 +2160,18 @@ html,body,#root,main {
   color:var(--ink)
 }
 ::-moz-selection {
-  background:var(--peach);
+  background:var(--accent-fill);
   color:#263248
 }
 ::selection {
-  background:var(--peach);
+  background:var(--accent-fill);
   color:#263248
 }
 a:focus-visible,button:focus-visible {
   outline-color:var(--focus)
 }
 .skip-link {
-  background:var(--peach);
+  background:var(--accent-fill);
   color:#263248
 }
 .hero-heading {
@@ -2187,10 +2187,10 @@ a:focus-visible,button:focus-visible {
   color:var(--faint)
 }
 .small-star,.skills-strip span,.wordmark span {
-  color:var(--warm-ink)
+  color:var(--highlight-ink)
 }
 .status-dot,:root[data-theme=light] .status-dot {
-  background:var(--peach);
+  background:var(--accent-fill);
   box-shadow:none
 }
 .hero-orbit {
@@ -2201,11 +2201,11 @@ a:focus-visible,button:focus-visible {
   box-shadow:none
 }
 .nav a:hover {
-  color:var(--warm-ink);
+  color:var(--highlight-ink);
   opacity:1
 }
 .contact-button {
-  background:var(--peach);
+  background:var(--accent-fill);
   color:var(--button-ink);
   outline:1px solid rgba(38,50,72,.35);
   outline-offset:-4px;
@@ -2237,10 +2237,10 @@ a:focus-visible,button:focus-visible {
   transition:color .2s
 }
 .service:hover .service-number,.service:hover .service-arrow {
-  color:var(--warm-ink)
+  color:var(--highlight-ink)
 }
 .light-contact {
-  background:var(--peach);
+  background:var(--accent-fill);
   color:#263248;
   border-color:#26324866
 }
@@ -2260,7 +2260,7 @@ a:focus-visible,button:focus-visible {
   color:var(--accent-ink)
 }
 .copy-email:hover {
-  color:var(--warm-ink)
+  color:var(--highlight-ink)
 }
 .project-summary>p {
   color:var(--muted)
@@ -2278,7 +2278,7 @@ a:focus-visible,button:focus-visible {
   background:var(--surface)
 }
 .source-link:hover,.more-work:hover,.footer-socials a:hover,.detail-toggle:hover {
-  color:var(--warm-ink)
+  color:var(--highlight-ink)
 }
 .more-work,.contact,.footer-bottom {
   border-color:var(--line)
@@ -2294,7 +2294,7 @@ a:focus-visible,button:focus-visible {
   color:var(--lavender)
 }
 .chrome-star span {
-  background:linear-gradient(140deg,var(--lavender) 3%,#6D8FB9 28%,#263248 46%,var(--blue) 52%,var(--peach) 63%,#546C8D 75%,#111722 95%)
+  background:linear-gradient(140deg,var(--lavender) 3%,#6D8FB9 28%,#263248 46%,var(--blue) 52%,var(--accent-fill) 63%,#546C8D 75%,#111722 95%)
 }
 .colophon,.colophon-button {
   background:var(--surface);
@@ -2452,7 +2452,7 @@ a:focus-visible,button:focus-visible {
 }
 .code-visual {
   display:block;
-  background:linear-gradient(140deg,var(--lavender),#4C6F9E 35%,var(--blue) 48%,#263248 66%,var(--peach));
+  background:linear-gradient(140deg,var(--lavender),#4C6F9E 35%,var(--blue) 48%,#263248 66%,var(--accent-fill));
   -webkit-background-clip:text;
   background-clip:text;
   -webkit-text-fill-color:transparent;
@@ -2522,7 +2522,7 @@ a:focus-visible,button:focus-visible {
 }
 .portrait-sticker {
   pointer-events:none;
-  background:var(--peach);
+  background:var(--accent-fill);
   color:#263248;
   box-shadow:0 8px 22px var(--card-shadow)
 }
@@ -2548,7 +2548,7 @@ a:focus-visible,button:focus-visible {
 }
 .contact-link-card:hover {
   transform:translateY(-3px);
-  border-color:var(--warm-ink)
+  border-color:var(--highlight-ink)
 }
 .contact-link-card>svg {
   flex-shrink:0;

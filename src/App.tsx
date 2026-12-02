@@ -89,7 +89,7 @@ const projects: Project[] = [
     demo: 'https://cafe-d-cruze-v2.vercel.app/',
     code: `${GITHUB}/cafe-d-cruze-v2`,
     image: `${legacyAssets}/projects/Screenshot_2026-08-28_133538.png`,
-    accent: '#d9b991',
+    accent: '#B9C8FA',
     details: [
       {
         title: 'The idea',
