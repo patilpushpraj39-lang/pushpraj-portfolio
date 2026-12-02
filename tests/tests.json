@@ -31,18 +31,18 @@
       "tap rotation",
       "bounded drag and return",
       "keyboard object interaction",
-      "original photograph in both themes"
+      "transparent anime-style portrait in both themes"
     ],
     "description": "The supplied portrait and decorative objects have real pointer, drag, tap, and keyboard interactions.",
     "steps": [
-      "Verify the hero shows the original photograph of Pushpraj with glasses and green headphones. Switch between light and dark modes and verify both.",
+      "Verify the hero shows the anime-style cutout of Pushpraj with glasses and green headphones. Check that the page background shows behind the portrait. Switch between light and dark modes and verify both.",
       "Move the pointer across the portrait, then click it to tilt.",
       "Drag the portrait sideways and release; it should settle back within its original position.",
       "Click the Chrome star control to rotate it.",
       "Navigate to About and interact with the Orbiting planet, Code symbol, and Database symbol controls.",
       "Focus an object, press Enter to rotate it, then press Escape to reset it."
     ],
-    "expected": "The original photograph loads inside its frame in both themes. Portrait and decorative interactions remain usable and bounded."
+    "expected": "The portrait cutout loads with a transparent background in both themes. Portrait and decorative interactions remain usable and bounded."
   },
   {
     "name": "Explore projects and reach contact destinations",

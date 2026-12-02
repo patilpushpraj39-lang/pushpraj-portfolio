@@ -236,8 +236,8 @@ function HeroSection({ theme, onToggle }: { theme: 'dark' | 'light'; onToggle: (
               {!portraitFailed ? (
                 <img
                   className="hero-portrait"
-                  src={`${import.meta.env.BASE_URL}images/pushpraj-about.jpg`}
-                  alt="Pushpraj Patil wearing glasses and headphones"
+                  src={`${import.meta.env.BASE_URL}resources/portrait-cutout.png`}
+                  alt="Anime-style portrait of Pushpraj Patil wearing glasses and headphones"
                   draggable={false}
                   loading="eager"
                   onError={() => setPortraitFailed(true)}
