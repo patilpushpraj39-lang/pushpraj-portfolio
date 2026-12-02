@@ -18,7 +18,7 @@ export function usePortfolioTheme() {
     document.documentElement.style.colorScheme = theme;
     document.querySelector('meta[name="theme-color"]')?.setAttribute(
       'content',
-      theme === 'dark' ? '#17191D' : '#E8E9EC',
+      theme === 'dark' ? '#111722' : '#E9E8F8',
     );
     try { localStorage.setItem(STORAGE_KEY, theme); } catch { /* Theme still works without storage. */ }
   }, [theme]);
