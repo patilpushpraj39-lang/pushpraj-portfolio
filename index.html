@@ -1,19 +1,20 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="light">
   <head>
     <meta charset="UTF-8" />
+    <meta name="theme-color" content="#E9E8F8" />
     <script>
       try {
-        var savedTheme = localStorage.getItem('pushpraj-portfolio-theme') === 'light' ? 'light' : 'dark';
-        document.documentElement.dataset.theme = savedTheme;
-        document.documentElement.style.colorScheme = savedTheme;
+        if (localStorage.getItem('pushpraj-portfolio-theme') === 'dark') {
+          document.documentElement.dataset.theme = 'dark';
+          document.querySelector('meta[name="theme-color"]').content = '#111722';
+        }
       } catch (error) {
-        document.documentElement.dataset.theme = 'dark';
+        /* The default light theme also works when storage is unavailable. */
       }
     </script>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#111722" />
     <meta
       name="description"
       content="Pushpraj Patil — Computer Engineering student and web developer in Pune. Explore responsive websites, React interfaces, and API-based projects."

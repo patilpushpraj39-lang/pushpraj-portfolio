@@ -7,9 +7,9 @@ const STORAGE_KEY = 'pushpraj-portfolio-theme';
 export function usePortfolioTheme() {
   const [theme, setTheme] = useState<Theme>(() => {
     try {
-      return localStorage.getItem(STORAGE_KEY) === 'light' ? 'light' : 'dark';
+      return localStorage.getItem(STORAGE_KEY) === 'dark' ? 'dark' : 'light';
     } catch {
-      return 'dark';
+      return 'light';
     }
   });
 

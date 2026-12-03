@@ -5,6 +5,7 @@
     "viewport": "desktop",
     "covers": [
       "light and dark mode",
+      "light mode by default",
       "saved theme preference",
       "matching contact buttons",
       "theme toggle keyboard access",
@@ -13,12 +14,12 @@
     ],
     "description": "Visitors can switch and retain both palettes while reading contact buttons, services, and keyboard focus indicators.",
     "steps": [
-      "Use the theme toggle to select light mode.",
+      "Open the portfolio in a fresh browser session and verify that light mode is selected.",
       "Verify the page has a soft lavender background, the Services section is sky blue, and contact buttons and the portrait sticker have periwinkle accents with dark readable labels.",
       "Tab to the theme toggle and a contact link and verify their focus outlines remain visible.",
-      "Reload and verify light mode is retained.",
       "Switch to dark mode, visit Services and Contact, then reload.",
-      "Verify the deep navy page, lavender text, blue accents, and periwinkle contact buttons are readable and dark mode remains selected."
+      "Verify the deep navy page, lavender text, blue accents, and periwinkle contact buttons are readable and dark mode remains selected.",
+      "Switch back to light mode and reload to verify that light mode is retained."
     ],
     "expected": "Both themes retain the requested palette and saved preference. Periwinkle is a restrained accent, text and focus indicators remain readable, and services and contact actions stay usable."
   },
@@ -93,7 +94,7 @@
     ],
     "description": "Phone visitors can switch themes, interact with the portrait, read project details, and access contact destinations without horizontal overflow.",
     "steps": [
-      "Switch to light mode using the icon button in the top bar.",
+      "Verify that light mode opens by default, then switch to dark and back using the icon button in the top bar.",
       "Tap the portrait and verify the page still scrolls vertically over the image.",
       "Use Services navigation and verify AI Automation appears as service 04 with its description and tags readable without horizontal overflow.",
       "Navigate to Projects and open then close LoanLens AI build details.",
